@@ -19,6 +19,7 @@ set(HS_MISSION_CONFIG_FILE_LIST
   hs_msgdefs.h
   hs_msg.h
   hs_msgstruct.h
+  hs_perfids.h
   hs_tbldefs.h
   hs_tbl.h
   hs_tblstruct.h

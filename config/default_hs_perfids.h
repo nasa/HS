@@ -20,8 +20,8 @@
  * @file
  *   CFS Health and Safety (HS) Application Performance IDs
  */
-#ifndef HS_PERFIDS_H
-#define HS_PERFIDS_H
+#ifndef DEFAULT_HS_PERFIDS_H
+#define DEFAULT_HS_PERFIDS_H
 
 /**
  * \defgroup cfshsmissioncfg CFS Health and Safety Mission Configuration
