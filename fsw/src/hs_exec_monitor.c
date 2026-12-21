@@ -52,7 +52,7 @@ typedef struct
  *-----------------------------------------------------------------*/
 static CFE_Status_t HS_ExecMon_FindTaskResId(const char *TaskName, CFE_ResourceId_t *ResIdPtr)
 {
-    CFE_ES_TaskId_t TaskId;
+    CFE_ES_TaskId_t TaskId = CFE_ES_TASKID_UNDEFINED;
     CFE_Status_t    Status;
 
     /* NOTE: This sets the TaskID output in all cases - will set to UNDEFINED if it fails */
@@ -70,7 +70,7 @@ static CFE_Status_t HS_ExecMon_FindTaskResId(const char *TaskName, CFE_ResourceI
  *-----------------------------------------------------------------*/
 static CFE_Status_t HS_ExecMon_FindCounterResId(const char *CounterName, CFE_ResourceId_t *ResIdPtr)
 {
-    CFE_ES_CounterId_t CounterId;
+    CFE_ES_CounterId_t CounterId = CFE_ES_COUNTERID_UNDEFINED;
     CFE_Status_t       Status;
 
     /* NOTE: This sets the CounterID output in all cases - will set to UNDEFINED if it fails */
